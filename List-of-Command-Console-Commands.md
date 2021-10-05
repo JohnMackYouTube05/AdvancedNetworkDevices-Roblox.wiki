@@ -31,6 +31,7 @@ Any other parameter used with this function will send back an error.
 - 'yellow'
 
 **Alternate Command Name:** `hmcolor`
+
 **Usage Example:** `hourminutecolor 'yellow'`
 
 ## secondscolor
@@ -41,6 +42,7 @@ Any other parameter used with this function will send back an error.
 - 'green'
 - 'yellow'
 **Alternate Command Name:** `seccolor`
+
 **Usage Example:** `secondscolor 'green'`
 
 ## playsound
@@ -74,6 +76,7 @@ Any other parameter used with this function will send back an error.
 - You can literally wrap any small amount of text in single quotes. and it will scroll across the display.
 
 **Usage Example:** `message 'Hello World!'`
+
 **Alternate Command Name:** `msg`
 
 
