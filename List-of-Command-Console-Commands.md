@@ -1,0 +1,90 @@
+# Commands
+This page provides all of the commands that can be used on the clocks and their valid parameters, as well as some usage examples.
+Every command is structured as follows: [command] '[parameter]' (Any parameter passed into these commands **must** be wrapped in single quotes, or else the command will not work recognize the parameter.)
+
+## clock
+**Function:** Changes the clock size.
+**Accepted Parameters:**
+
+ - 'small'
+ - 'large'
+
+Any other parameter used with this function will send back an error.
+**Usage Example:** `clock 'large'`
+
+## datecolor
+**Function:** Changes the text color of the label showing the current date.
+**Accepted Parameters:**
+- 'red'
+- 'gold'
+- 'green'
+- 'yellow'
+
+**Usage Example:** `datecolor 'red'`
+
+## hourminutecolor
+**Function:** Changes the text color of the label showing the current hour and minute.
+**Accepted Parameters:**
+- 'red'
+- 'gold'
+- 'green'
+- 'yellow'
+
+**Alternate Command Name:** `hmcolor`
+**Usage Example:** `hourminutecolor 'yellow'`
+
+## secondscolor
+**Function:** Changes the text color of the label showing the current second.
+**Accepted Parameters:**
+- 'red'
+- 'gold'
+- 'green'
+- 'yellow'
+**Alternate Command Name:** `seccolor`
+**Usage Example:** `secondscolor 'green'`
+
+## playsound
+**Function:** Plays a sound with the specified audio ID through the clock's inbuilt speaker.
+- This command's parameter is optional. Specifying a parameter of '0', two single quotes with nothing in between them, or no quotes at all will tell the clock to stop playing the sound.
+**Accepted Parameters:**
+- '0'
+- ''
+- the asset id of any (non-archived) audio on the Roblox Library.
+
+**Usage Example:** `playsound '4909082864'`
+
+## alarm
+**Function:** Turns on the corresponding alarm LED, and plays the corresponding pixel art design and sounds.
+
+**Accepted Parameters:**
+
+- 'tornado' - Turns on the red LED, while playing the text-to-speech tornado warning and playing the corresponding animation.
+- 'lockdown' - Turns on the blue LED and makes it blink, while playing the lockdown announcement and displaying the corresponding animation.
+- 'clear' - Turns off all LEDs, and plays an all-clear announcement, while scrolling the same thing that the announcement says across the display.
+
+**Usage Example:** `alarm 'lockdown'`
+
+## message
+
+**Function:** Scrolls a custom message across the display for a few seconds before returning to the default clock mode.
+*Please note that anything longer than a short sentence or two will be most likely truncated.*
+
+**Accepted Parameters:**
+
+- You can literally wrap any small amount of text in single quotes. and it will scroll across the display.
+
+**Usage Example:** `message 'Hello World!'`
+**Alternate Command Name:** `msg`
+
+
+## help
+**Function:** Displays the help menu in the command console.
+
+**Accepted Parameters:** N/A
+
+## bell
+**Function:** Plays a 700 Hz tone for 4 seconds (like a school bell).
+
+**Accepted Parameters:** N/A
+___
+
