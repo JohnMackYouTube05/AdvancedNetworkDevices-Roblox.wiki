@@ -79,6 +79,21 @@ Any other parameter used with this function will send back an error.
 
 **Alternate Command Name:** `msg`
 
+## setclockname
+
+Sets the name of the clock (Defined in the module script). More use on this function coming soon.
+
+**Usage Example:** `setclockname 'Rick Roll Clock'`
+
+**Accepted Parameters:** Any string wrapped in single quotes.
+
+## getclockname
+
+Returns the currently set name of the clock.
+
+**Usage Example:** `getclockname`
+
+**Accepted Parameters:** N/A (No parameters needed)
 
 ## help
 **Function:** Displays the help menu in the command console.
