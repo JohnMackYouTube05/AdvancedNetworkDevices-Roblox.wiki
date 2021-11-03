@@ -62,6 +62,10 @@ Any other parameter used with this function will send back an error.
 
 - 'tornado' - Turns on the red LED, while playing the text-to-speech tornado warning and playing the corresponding animation.
 - 'lockdown' - Turns on the blue LED and makes it blink, while playing the lockdown announcement and displaying the corresponding animation.
+- 'fire' - Turns on the white LED and makes it blink, while playing a fire alarm announcement and displaying the corresponding pixmap.
+ - 'evac'/'evacuate' - Turns on the white LED and makes it blink, while playing a siren and a voice announcement to evacuate the building, and displaying "Evacuate" as a pixmap on the display.
+- 'hold' - Turns on the blue LED, while displaying "HOLD" on the screen as a pixmap.
+- 'test' - Turns on all 3 LEDs and makes them blink, while displaying "TEST" on the screen as a pixmap.
 - 'clear' - Turns off all LEDs, and plays an all-clear announcement, while scrolling the same thing that the announcement says across the display.
 
 **Usage Example:** `alarm 'lockdown'`
